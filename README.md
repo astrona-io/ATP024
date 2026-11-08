@@ -23,5 +23,6 @@ and Pruner v0.4.4. The source for every fact is the Tekton documentation,
 
 The site picks it up through [astrona-content](https://github.com/astrona-io/astrona-content):
 a file in `courses/` that points at this repository, and the content sync
-builds the course — one section per stage, with the readings, playgrounds and
-labs each stage repository lists in its `astrona.yaml`. The course file is `courses/tekton.yaml` (draft).
+builds the course — one section per stage, one module per `modules:` entry
+of the stage repository's `astrona.yaml` (7 to 10 modules per domain since
+2026-11-08), with the readings, playgrounds and labs each module lists. The course file is `courses/tekton.yaml` (draft).

@@ -11,7 +11,7 @@ metadata:
     and supply chain security with Tekton Chains plus day-to-day operations —
     with readings, ungraded playgrounds and graded hands-on labs that run on
     your own computer with the Astrona CLI.
-  version: "0.1.0"
+  version: "0.2.0"
   language: "en"
   maturity: draft
   authors:
@@ -50,12 +50,18 @@ spec:
     - "Keep pipeline definitions next to the code with Pipelines-as-Code and report results back to pull requests."
     - "Sign and attest build output with Tekton Chains, and operate Tekton with the Operator, pruning and Prometheus metrics."
 
-  # One stage per domain. Weights follow the path's own domain plan.
+  # One stage per domain. Weights follow the path's own domain plan. Each
+  # stage's learningOutcomes are the section titles of its repository; the
+  # repository manifest lists one module per entry under those sections.
   stages:
     - id: "ATP024-STG001"
       title: "Fundamentals, Architecture & tkn CLI"
       description: "What Tekton is, its Kubernetes-native execution model (custom resources, one pod per TaskRun, one container per step), the Tekton components, installing Pipelines and the Dashboard, and the tkn CLI."
       weight: 10
+      learningOutcomes:
+        - "Tekton Architecture And The Execution Model"
+        - "Install Tekton Pipelines And The Dashboard"
+        - "Run And Inspect Work With The tkn CLI"
       maturity: draft
       content:
         - ref: ATS124
@@ -67,6 +73,11 @@ spec:
       title: "Tasks, Steps & Workspaces"
       description: "The anatomy of a Task, the TaskRun lifecycle, parameters and results, Workspaces backed by PersistentVolumeClaims, ConfigMaps, Secrets and emptyDir, step termination and error handling."
       weight: 20
+      learningOutcomes:
+        - "Write Tasks With Steps, Parameters And Results"
+        - "Share Data With Workspaces"
+        - "Step Lifecycle And A Container Build Task"
+        - "Run And Debug Tasks"
       maturity: draft
       content:
         - ref: ATS125
@@ -78,6 +89,10 @@ spec:
       title: "Pipelines, Task Graphs & Custom Tasks"
       description: "Pipelines and PipelineRuns, ordering with runAfter and results, when expressions, finally tasks, timeouts, retries, matrix fan-out and custom tasks."
       weight: 25
+      learningOutcomes:
+        - "Pipelines And The Task Graph"
+        - "Control Flow With When, Finally, Timeouts And Retries"
+        - "Matrix Fan-Out, Custom Tasks And An End-To-End CI Pipeline"
       maturity: draft
       content:
         - ref: ATS126
@@ -89,6 +104,10 @@ spec:
       title: "Triggers, Interceptors & Event-Driven CI"
       description: "Tekton Triggers: EventListener, Trigger, TriggerBinding, ClusterTriggerBinding and TriggerTemplate, and interceptors for GitHub, GitLab, Bitbucket, CEL filtering and webhook secret checks."
       weight: 15
+      learningOutcomes:
+        - "Tekton Triggers Architecture And RBAC"
+        - "Verify And Filter Events With Interceptors"
+        - "Event-Driven CI End To End"
       maturity: draft
       content:
         - ref: ATS127
@@ -100,6 +119,10 @@ spec:
       title: "Pipelines-as-Code & Git-Native CI"
       description: "Pipelines-as-Code: the .tekton directory, GitHub App and webhook integration, repository scoping, pull request status reporting, concurrency and branch matching."
       weight: 15
+      learningOutcomes:
+        - "Install Pipelines-as-Code And Connect A Repository"
+        - "The .tekton Directory And Event Matching"
+        - "Pull Request Status, Concurrency And Access Control"
       maturity: draft
       content:
         - ref: ATS128
@@ -111,6 +134,10 @@ spec:
       title: "Supply Chain Security With Chains & Operations"
       description: "Tekton Chains for signed SLSA provenance with Sigstore, the Tekton Operator, pruning of old TaskRuns and PipelineRuns, and Prometheus monitoring."
       weight: 15
+      learningOutcomes:
+        - "Sign And Attest Builds With Tekton Chains"
+        - "Operate Tekton With The Operator And The Pruner"
+        - "Monitor Tekton With Prometheus"
       maturity: draft
       content:
         - ref: ATS129
