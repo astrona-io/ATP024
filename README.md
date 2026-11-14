@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/tekton">
+    <img src="https://astrona.io/courses/tekton/banner.svg" alt="Tekton: course domains on Astrona" width="100%">
+  </a>
+</p>
+
 # ATP024 — Tekton
 
 An Astrona **training path**: a course track that groups training series
