@@ -13,7 +13,7 @@ metadata:
     your own computer with the Astrona CLI.
   version: "0.2.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -62,7 +62,7 @@ spec:
         - "Tekton Architecture And The Execution Model"
         - "Install Tekton Pipelines And The Dashboard"
         - "Run And Inspect Work With The tkn CLI"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS124
           repository: "https://github.com/astrona-io/ATS124"
@@ -78,7 +78,7 @@ spec:
         - "Share Data With Workspaces"
         - "Step Lifecycle And A Container Build Task"
         - "Run And Debug Tasks"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS125
           repository: "https://github.com/astrona-io/ATS125"
@@ -93,7 +93,7 @@ spec:
         - "Pipelines And The Task Graph"
         - "Control Flow With When, Finally, Timeouts And Retries"
         - "Matrix Fan-Out, Custom Tasks And An End-To-End CI Pipeline"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS126
           repository: "https://github.com/astrona-io/ATS126"
@@ -108,7 +108,7 @@ spec:
         - "Tekton Triggers Architecture And RBAC"
         - "Verify And Filter Events With Interceptors"
         - "Event-Driven CI End To End"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS127
           repository: "https://github.com/astrona-io/ATS127"
@@ -123,7 +123,7 @@ spec:
         - "Install Pipelines-as-Code And Connect A Repository"
         - "The .tekton Directory And Event Matching"
         - "Pull Request Status, Concurrency And Access Control"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS128
           repository: "https://github.com/astrona-io/ATS128"
@@ -138,7 +138,7 @@ spec:
         - "Sign And Attest Builds With Tekton Chains"
         - "Operate Tekton With The Operator And The Pruner"
         - "Monitor Tekton With Prometheus"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS129
           repository: "https://github.com/astrona-io/ATS129"
